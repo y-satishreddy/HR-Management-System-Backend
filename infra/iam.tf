@@ -17,7 +17,7 @@ resource "aws_iam_policy" "employee_document_s3_policy" {
         ]
 
         Resource = "${aws_s3_bucket.employee_documents.arn}/*"
-      },{
+        }, {
         Effect = "Allow"
 
         Action = [
