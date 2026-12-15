@@ -59,6 +59,9 @@ spring:
           DEPARTMENT-SERVICE:
             connectTimeout: 2000
             readTimeout: 3000
+    aws:
+      region:
+        static: ap-southeast-2
 
 resilience4j:
   circuitbreaker:
@@ -72,3 +75,12 @@ resilience4j:
         permitted-number-of-calls-in-half-open-state: 3
         ignore-exceptions:
           - pl.piomin.services.employee.exception.DepartmentNotFoundException
+
+app:
+  aws:
+    s3:
+      bucket: employee-management-dev-documents-sm2026
+
+    sqs:
+      document-events-queue: employee-management-dev-document-events
+      document-dlq: employee-management-dev-document-dlq
