@@ -1,7 +1,6 @@
 package pl.piomin.services.employee.exception;
 
 import pl.piomin.services.employee.enums.ErrorCodes;
-import pl.piomin.services.employee.model.ErrorCode;
 
 import java.time.LocalDateTime;
 import java.util.List;
@@ -70,4 +69,6 @@ public class ErrorResponse {
     public void setErrors(List<ValidationError> errors) {
         this.errors = errors;
     }
+
+
 }
