@@ -26,4 +26,10 @@ public interface EmployeeDocumentRepository extends JpaRepository<EmployeeDocume
             DocumentStatus status
     );
 
+    boolean existsByEmployeeIdAndDocumentTypeAndStatusIn(
+            Long employeeId,
+            DocumentType documentType,
+            List<DocumentStatus> statuses
+    );
+
 }

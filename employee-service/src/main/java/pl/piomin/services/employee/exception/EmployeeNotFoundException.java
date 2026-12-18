@@ -1,4 +1,6 @@
-public static class EmployeeNotFoundException extends RuntimeException {
+
+package pl.piomin.services.employee.exception;
+public class EmployeeNotFoundException extends RuntimeException {
     public EmployeeNotFoundException(String employeeNotFound) {
 
     }
