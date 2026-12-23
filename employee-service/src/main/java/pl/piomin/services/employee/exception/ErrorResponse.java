@@ -29,7 +29,19 @@ public class ErrorResponse {
         this.message = message;
         this.errors = errors;
     }
+    public ErrorResponse(
 
+            int status,
+            ErrorCodes errorCode,
+            String message,
+         ) {
+
+
+        this.status = status;
+        this.errorCode = errorCode;
+        this.message = message;
+
+    }
     public LocalDateTime getTimestamp() {
         return timestamp;
     }

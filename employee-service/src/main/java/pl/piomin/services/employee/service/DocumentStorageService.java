@@ -1,5 +1,11 @@
 package pl.piomin.services.employee.service;
 
-public interface DocumentStorageService {
+import pl.piomin.services.employee.dto.DocumentUploadRequestDTO;
+import pl.piomin.services.employee.dto.DocumentUploadResponseDTO;
 
+public interface DocumentStorageService {
+    public DocumentUploadResponseDTO generateDocumentUploadUrl(
+            Long employeeId,
+            DocumentUploadRequestDTO request
+    );
 }
