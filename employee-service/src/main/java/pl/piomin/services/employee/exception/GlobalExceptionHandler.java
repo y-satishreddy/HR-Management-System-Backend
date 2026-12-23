@@ -12,6 +12,6 @@ public class GlobalExceptionHandler {
         ErrorResponse errorResponse = new ErrorResponse(
                 documentException.getHttpStatus().value(), documentException.getErrorCode(),documentException.getMessage()
         );
-        return ResponseEntity.status(documentException.getHttpStatus()).body(errorResponse);
+         return ResponseEntity.status(documentException.getHttpStatus()).body(errorResponse);
     }
 }
